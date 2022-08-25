@@ -7,8 +7,8 @@
     * [ ] Less Privileged App Container (LPAC)
 * [ ] Job object lockdown
     * [X] Job object creation
-    * [ ] Per-process
-    * [ ] Lower active processes post-launch
+    * [x] Per-process
+    * [x] Lower active processes post-launch
     * [ ] Cleanup API
 * [X] Alternative desktop object
 * [ ] Alternative console object?
