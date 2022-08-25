@@ -25,7 +25,9 @@ All of this can be thrown away once initialized.  You'll typically see `STATUS_A
   | `S-1-5-5-?-??` | Logon Session SID
 
 This allows init and use of `BCryptGenRandom` from cryptbase.dll, which is used for initialization of hashmap seeding.
-Most of this can be thrown away once initialized, but keeping the user or session SID is necessary to safely seed hashmaps on new threads.
+Most of this can be thrown away once initialized, but keeping the user or session SID is necessary to safely seed hashmaps on new threads, at least on rust 1.63.0 (more recent may safely fall back on RtlGenRandom / SystemFunction036)
+* [rust-lang/rust@1.63.0: std/src/sys/windows/rand.rs: panic location](https://github.com/rust-lang/rust/blob/1.63.0/library/std/src/sys/windows/rand.rs#L16)
+* [rust-lang/rust@master: srd/src/sys/windows/rand.rs](https://github.com/rust-lang/rust/blob/master/library/std/src/sys/windows/rand.rs)
 
 
 
