@@ -1,5 +1,3 @@
-# Access Token APIs
-
 ## Types
 Access tokens are referenced by `HANDLE`.  This is conceptually similar to a `Box<Arc<NtAccessToken>>`'s raw pointer.  Caveats:
 *   Windows provides no actual RAII type.
