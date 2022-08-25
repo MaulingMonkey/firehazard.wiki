@@ -2,9 +2,13 @@
 
 For loading some of the most basic system DLLs, it's useful to spawn with:
 * `SeChangeNotifyPrivilege`
-* `S-1-1-0` "Everyone" enabled + restricted
+* Enabled + Restricted:
+  | SID            | Desc     | For |
+  | -------------- | -------- | --- |
+  | `S-1-5-32-545` | Users    | ...if dynamically linking the CRT
+  | `S-1-1-0`      | Everyone | `/KnownDlls` (even if no DLLs are linked)
 
-This allows access to `/KnownDlls` / `kernel32.dll` and prevents pre-main `STATUS_ACCESS_DENIED`.  All of this can be thrown away once initialized.
+All of this can be thrown away once initialized.  You'll typically see `STATUS_ACCESS_DENIED` (`/KnownDlls`) or `STATUS_DLL_NOT_FOUND` (can't find CRT DLL) with lesser permissions.
 
 
 
@@ -27,6 +31,19 @@ Most of this can be thrown away once initialized, but keeping the user or sessio
 
 
 # Child Process
+
+Consider building with:
+```toml
+# .cargo/config.toml
+[target.x86_64-pc-windows-msvc]
+rustflags = [
+    "-Ccontrol-flow-guard=checks",   # extra security checks
+    "-Ctarget-feature=+crt-static",  # require fewer permissions (don't need to find CRT DLL)
+]
+
+[target.i686-pc-windows-msvc]
+# ...
+```
 
 ## Lowering to final integrity level
 
