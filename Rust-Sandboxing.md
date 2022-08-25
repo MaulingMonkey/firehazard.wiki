@@ -44,6 +44,7 @@ rustflags = [
 [target.i686-pc-windows-msvc]
 # ...
 ```
+You can test if this was done by checking `cfg!(target_feature = "crt-static")`
 
 ## Lowering to final integrity level
 
