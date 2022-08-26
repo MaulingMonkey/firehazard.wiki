@@ -8,7 +8,6 @@
 ## Research
 * [ ] Injecting code into early DLL init / modifying imports?
 * [ ] Parse PEs for forbidden imports (would be a debugging feature, not a security feature)
-* [ ] WASM -> heavily sandboxed x64 PE compiler
 * [ ] Inject info into sandboxed child process with:
     * [ ] ~~VirtualAllocEx~~
     * [ ] ~~Thread injection to call API?~~
