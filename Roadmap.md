@@ -1,38 +1,3 @@
-## Security
-* [x] SID lockdown
-* [X] Privileges lockdown
-* [X] Integrity level lockdown
-* [ ] AppContainer s?
-    * [ ] Low box token?
-    * [ ] Less Privileged App Container (LPAC)
-* [ ] Job object lockdown
-    * [X] Job object creation
-    * [x] Per-process
-    * [x] Lower active processes post-launch
-    * [ ] Cleanup API
-* [X] Alternative desktop object
-* [ ] Alternative console object?
-* [X] Process mitigation policies
-    * [X] Apply to max_sandbox
-    * [X] ASLR
-    * [X] Heap corruption terminate
-    * [X] Strict handle checks
-    * [X] ProcessSystemCallDisablePolicy
-    * [X] ProcessExtensionPointDisablePolicy
-    * [X] ProcessFontDisablePolicy
-    * [X] ProcessSignaturePolicy
-    * [X] ProcessImageLoadPolicy
-    * [X] Control Flow Guard
-    * [X] CET Shadow Stack
-* [ ] SYSTEM_MANDATORY_LABEL_NO_WRITE_UP \| SYSTEM_MANDATORY_LABEL_NO_READ_UP \| SYSTEM_MANDATORY_LABEL_NO_EXECUTE_UP
-* [ ] `HANDLE` auditing
-    * [ ] [GetProcessHandleCount](https://docs.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-getprocesshandlecount)
-    * [ ] [NtQuerySystemInformation](https://docs.microsoft.com/en-us/windows/win32/api/winternl/nf-winternl-ntquerysysteminformation)(SystemHandleInformation, ...)
-    * [ ] `process::ThreadAttributeRef::handle_list` allows passing in a specific list of handles
-* [ ] [Private object namespaces](https://docs.microsoft.com/en-us/windows/win32/api/winbase/nf-winbase-createprivatenamespacea) for e.g. jobs?
-* [X] Scrub environment
-    * [X] Environment type is specified by flag, type-check [`create_process_as_user_w`]
-
 <https://github.com/chromium/chromium/blob/main/docs/design/sandbox.md>
 
 ## Bugs/Caveats
