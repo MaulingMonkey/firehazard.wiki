@@ -4,7 +4,3 @@
 * [ ] Doubled-up SIDs in procexp with some uses of create restricted token?
 * [ ] Issues lowering token integrity in multithreaded debug mode?
 * [ ] Thread pause/unpause dance doesn't do what I think it does?
-
-## Research
-* [ ] Injecting code into early DLL init / modifying imports?
-* [ ] Parse PEs for forbidden imports (would be a debugging feature, not a security feature)
