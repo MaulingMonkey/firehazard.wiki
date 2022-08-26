@@ -7,7 +7,6 @@
 
 ## Refactoring
 * [ ] High level sandboxing API
-* [ ] Well known SID constants (inc. chromium installer SIDs?)
 
 ## Research
 * [ ] Temporary sandboxing SIDs?
