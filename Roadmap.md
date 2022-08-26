@@ -6,7 +6,6 @@
 * [ ] Thread pause/unpause dance doesn't do what I think it does?
 
 ## Research
-* [ ] Temporary sandboxing SIDs?
 * [ ] Injecting code into early DLL init / modifying imports?
 * [ ] Parse PEs for forbidden imports (would be a debugging feature, not a security feature)
 * [ ] WASM -> heavily sandboxed x64 PE compiler
