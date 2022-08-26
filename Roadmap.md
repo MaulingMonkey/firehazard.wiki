@@ -8,7 +8,3 @@
 ## Research
 * [ ] Injecting code into early DLL init / modifying imports?
 * [ ] Parse PEs for forbidden imports (would be a debugging feature, not a security feature)
-* [ ] Inject info into sandboxed child process with:
-    * [ ] ~~VirtualAllocEx~~
-    * [ ] ~~Thread injection to call API?~~
-    * [ ] Passing in pipe `HANDLE`s and using those for API calls?
