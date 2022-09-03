@@ -1,11 +1,11 @@
 Windows Vista introduced Integrity levels, of which 5 are named:
 
-| Integrity | SID (Decimal) | SID (Hex)     | Notes                         |
-| --------- | ------------- | ------------- | ----------------------------- |
-| Untrusted | S-1-16-0      | S-1-16-0x0000 | Trouble loading system DLLs   |
-| Low       | S-1-16-4096   | S-1-16-0x1000 |                               |
-| Medium    | S-1-16-8192   | S-1-16-0x2000 | Typical user                  |
-| High      | S-1-16-12288  | S-1-16-0x3000 | Elevated/Admin                |
+| Integrity | SID (Decimal) | SID (Hex)     | Notes                             |
+| --------- | ------------- | ------------- | --------------------------------- |
+| Untrusted | S-1-16-0      | S-1-16-0x0000 | Trouble loading system DLLs       |
+| Low       | S-1-16-4096   | S-1-16-0x1000 |                                   |
+| Medium    | S-1-16-8192   | S-1-16-0x2000 | Typical user process              |
+| High      | S-1-16-12288  | S-1-16-0x3000 | Typical elevated/admin process    |
 | System    | S-1-16-16384  | S-1-16-0x4000 |
 
 This provides various protections:
