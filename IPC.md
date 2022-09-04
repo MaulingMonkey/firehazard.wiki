@@ -4,4 +4,8 @@
 | [Anonymous Pipes](https://docs.microsoft.com/en-us/windows/win32/ipc/anonymous-pipes)               | ✔️  | 1-way bytewise tcp-ish messaging
 | [Named Pipes](https://docs.microsoft.com/en-us/windows/win32/ipc/named-pipes)                       | ?   | 2-way bytewise or framed interleaved nonsense
 | [Shared Memory](https://docs.microsoft.com/en-us/windows/win32/memory/creating-named-shared-memory) | ?  |
-| Sockets                                                                                             | ❌ | Complicated to secure (SSH, HTTPS, certificates, ...)
+| Sockets | ❌ | Complicated to secure (SSH, HTTPS, certificates, ...)
+| RPC | ❌ | Complicated?
+| [Events](https://docs.microsoft.com/en-us/windows/win32/sync/event-objects) | ? | Simple signaling
+| [Mutex](https://docs.microsoft.com/en-us/windows/win32/sync/mutex-objects) | ? | Simple mutual exclusion
+| Files dropped in a polled folder | ? | Can queue offline
