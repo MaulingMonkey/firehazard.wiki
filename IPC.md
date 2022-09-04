@@ -12,4 +12,5 @@
 
 
 ### References
-* [Communicating with desktop apps (Win32), NT services, or drivers](https://docs.microsoft.com/en-us/gaming/game-bar/guide/communicating-apps)
+* [Communicating with desktop apps (Win32), NT services, or drivers](https://docs.microsoft.com/en-us/gaming/game-bar/guide/communicating-apps) (Xbox Game Bar)
+* [Interprocess communication (IPC)](https://docs.microsoft.com/en-us/windows/uwp/communication/interprocess-communication) (UWP focused)
