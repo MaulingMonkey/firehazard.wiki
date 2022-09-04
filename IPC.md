@@ -9,3 +9,7 @@
 | [Events](https://docs.microsoft.com/en-us/windows/win32/sync/event-objects) | ? | Simple signaling
 | [Mutex](https://docs.microsoft.com/en-us/windows/win32/sync/mutex-objects) | ? | Simple mutual exclusion
 | Files dropped in a polled folder | ? | Can queue offline
+
+
+### References
+* [Communicating with desktop apps (Win32), NT services, or drivers](https://docs.microsoft.com/en-us/gaming/game-bar/guide/communicating-apps)
