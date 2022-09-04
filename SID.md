@@ -49,3 +49,4 @@ A security identifier (SID) is a unique value of variable length used to identif
 *   [Capability SIDs](https://docs.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-security-identifiers#capability-sids)
 *   [DeriveCapabilitySidsFromName](https://docs.microsoft.com/en-us/windows/win32/api/securitybaseapi/nf-securitybaseapi-derivecapabilitysidsfromname)
 *   [Privexec#11: Request: Manually Add Capability SIDs](https://github.com/M2Team/Privexec/issues/11)
+*   [Custom Capability sample](https://github.com/microsoft/Windows-universal-samples/tree/main/Samples/CustomCapability)
