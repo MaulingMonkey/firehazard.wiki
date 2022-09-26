@@ -7,6 +7,7 @@
 * [The poisoned NUL byte, 2014 edition](https://googleprojectzero.blogspot.com/2014/08/the-poisoned-nul-byte-2014-edition.html)
 * [Confused deputy problem](https://en.wikipedia.org/wiki/Confused_deputy_problem)
 * [IDN homograph attack](https://en.wikipedia.org/wiki/IDN_homograph_attack)
+* [CAPEC-52: Embedding NULL Bytes](https://capec.mitre.org/data/definitions/52.html)
 
 ### Misc.
 
