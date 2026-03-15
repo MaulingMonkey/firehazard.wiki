@@ -1,3 +1,4 @@
+*   <https://github.com/PowerShell/openssh-portable/blob/78cef959136476d67769016c3866700375d77ee2/contrib/win32/win32compat/win32_usertoken_utils.c>
 *   <https://github.com/mity/old-new-win32api#security-permissions-attributes-and-identifiers>
 *   <https://github.com/chromium/chromium/blob/main/docs/design/sandbox.md>
 *   <https://github.com/chromium/chromium/tree/main/sandbox/win/src>
